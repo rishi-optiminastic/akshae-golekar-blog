@@ -197,6 +197,60 @@ This is why the standards a company establishes early matter so much.
 
 They influence what people accept, what leaders reward and what the organization eventually becomes known for.
 
+### Case study 1: Toyota: The Value of Getting Better
+
+Toyota did not build its reputation by trying to make everything happen overnight.
+
+One of the ideas behind its production philosophy is Kaizen. Continuous improvement. The belief that a process can always become a little better.
+
+A problem on the production line is not something to hide or pass along. It is something to identify, understand and correct.
+
+That sounds simple. It is not.
+
+It requires people to pay attention to small things. 
+
+To question familiar processes. 
+
+To accept that yesterday's solution may not be good enough tomorrow.
+
+Over time, these small improvements become part of how the organisation operates.
+
+This is an important distinction.
+
+Some companies wait for a major problem before changing anything. Others build a culture where problems are noticed before they become expensive.
+
+The difference may not be visible in a quarterly announcement. But it becomes visible in the quality of the work.
+
+Toyota's story reminds us that excellence is rarely the result of one extraordinary decision.
+
+It is often the result of ordinary decisions, repeated well.
+
+### Case study 2 : Patagonia: Building a Brand That Believes in What It Sells
+
+Most businesses want customers to buy again.
+
+Patagonia built an interesting part of its identity around a different idea: helping customers use what they have for longer.
+
+Through its Worn Wear programme, the company encourages customers to repair, reuse and buy pre-owned Patagonia clothing.
+
+Think about what that means.
+
+A company that sells clothing is also encouraging people not to replace their clothing unnecessarily.
+
+It is an unusual position in a market where newness is often treated as the primary reason to buy.
+
+But there is a larger business idea behind it.
+
+A customer does not build trust in a brand simply because they purchased something once. Trust develops when the product continues to deliver value long after the transaction.
+
+A repair service may not create the same excitement as a new product launch. But it gives the customer another reason to believe in the company.
+
+And that belief has a longer life than a campaign.
+
+Patagonia demonstrates that a brand's strongest promise is not always what it says about its products.
+
+Sometimes, it is what it is willing to do after the sale.
+
 ### My Opinion
 
 I believe the companies that last are not necessarily the ones that move the fastest.
@@ -218,3 +272,5 @@ Because the real achievement is not simply building a company that grows.
 It is building one that can continue to grow without losing the qualities that made it worth building in the first place.
 
 **The applause can wait. The foundation cannot.**
+
+Reading Material:Toyota Production System: [Toyota's official explanation of its production philosophy](https://global.toyota/en/company/vision-and-philosophy/production-system/?region=japan&utm_source=chatgpt.com).Toyota's continuous improvement history: [Toyota – Total Quality Management](https://www.toyota-global.com/company/history_of_toyota/75years/data/company_information/management_and_finances/management/tqm/change.html?utm_source=chatgpt.com).Patagonia Worn Wear: [Patagonia's official Worn Wear information and company updates](https://www.patagoniaworks.com/press?utm_source=chatgpt.com).Patagonia's 2025 progress report: [Patagonia Work in Progress Report 2025](https://www.patagonia.com/media/pdf/patagonia-progress-report-2025.pdf?utm_source=chatgpt.com#page=100).
