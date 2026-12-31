@@ -1,8 +1,7 @@
 ---
 title: "Long Way Round: In Praise of Slow Companies"
-description: In a world obsessed with rapid growth, quick launches and instant
-  success, discover why building a lasting company requires patience, discipline
-  and the courage to prioritise long-term value over short-term applause.
+description: Why patience, consistency and strong values build companies that
+  last by Akshae Golekar
 pubDate: 2026-12-31
 heroImage: /uploads/whatsapp-image-2026-12-31-at-10.41.03-am.jpeg
 tags: []
