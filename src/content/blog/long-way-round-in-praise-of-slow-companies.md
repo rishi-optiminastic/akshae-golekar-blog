@@ -6,7 +6,7 @@ description: In a world obsessed with rapid growth, quick launches and instant
 pubDate: 2026-12-31
 heroImage: /uploads/whatsapp-image-2026-12-31-at-10.41.03-am.jpeg
 tags: []
-draft: true
+draft: false
 ---
 Speed gets the applause. 
 
