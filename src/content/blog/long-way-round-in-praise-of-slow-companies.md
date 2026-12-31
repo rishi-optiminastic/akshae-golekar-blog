@@ -7,7 +7,7 @@ heroImage: /uploads/whatsapp-image-2026-12-31-at-10.41.03-am.jpeg
 tags: []
 draft: false
 ---
-# Long Way Round: Why the Best Companies Are Not Always the Fastest
+# Long Way Round: In Praise of Slow Companies
 
 *Speed gets attention.* 
 
