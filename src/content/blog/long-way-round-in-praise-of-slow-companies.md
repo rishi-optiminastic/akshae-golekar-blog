@@ -7,80 +7,214 @@ heroImage: /uploads/whatsapp-image-2026-12-31-at-10.41.03-am.jpeg
 tags: []
 draft: false
 ---
-Speed gets the applause. 
+# Long Way Round: Why the Best Companies Are Not Always the Fastest
 
-Patience gets the compounding.
+*Speed gets attention.* 
 
-We celebrate the fast company.
+*Consistency builds businesses.*
 
-The quick raise.
+We have become very good at celebrating speed.
 
-The launch in six weeks. 
+The quick launch. 
 
-The growth chart that looks like a wall. 
+The rapid expansion. 
 
-I understand the appeal. 
+The funding announcement. 
 
-Speed is visible. 
+The company that enters three markets before another has figured out its first.
 
-Patience is not.
+In business, moving fast is often treated as proof of ambition. The faster a company grows, the more successful it appears. The more announcements it makes, the more relevant it seems.
 
-But visible and valuable are different things.
+I understand the appeal. Growth is visible. Progress can be presented in numbers. Patience, on the other hand, rarely makes an impressive headline.
 
-### **Speed borrows. Patience builds.**
+But there is a question worth asking.
 
-A company can move fast by skipping steps. It can hire before it knows what good looks like. It can sell before it can deliver. It can promise what the team has not yet learned to do.
+Are we building companies that grow quickly, or companies that know how to last?
 
-For a while, this works. 
+These are not always the same thing.
 
-Then the bill arrives. 
+### The problem with chasing speed
 
-Customers leave. 
+There is nothing inherently wrong with moving fast. In fact, businesses that cannot adapt quickly risk becoming irrelevant.
 
-Good people tire. 
+The problem begins when speed becomes the objective rather than a means to achieve something meaningful.
 
-The same problem returns under a new name.
+A company hires aggressively because it wants to look bigger. It enters a new market because a competitor has done so. It launches a product before understanding whether the customer actually needs it.
 
-The slow company is not idle. It is doing the work that does not photograph well. It fixes the process. It trains the second person. It says no to a client it cannot serve properly.
+The activity increases, but the foundation does not necessarily improve.
 
-### **The long way is where standards live**
+Eventually, the gaps become visible.
 
-Taking the long way is easy to say when nothing is pressing. It is harder when a competitor is louder, a quarter is thin, and a shortcut is sitting on the table.
+The sales team promises something the delivery team cannot execute. New employees join without proper processes to guide them. Customers experience different standards depending on whom they speak to.
 
-That is the real test. Not whether you value quality. Whether you value it when it costs you something.
+What initially looked like growth begins creating operational pressure.
 
-•         A slow company repeats its promise until it can keep it every time.
+This is the part of business expansion that rarely appears in announcements.
 
-•         It grows at the pace its people can grow.
+Growth is not simply about increasing the number of customers, employees or markets. It is about increasing the organisation's ability to serve them without compromising what made the business valuable in the first place.
 
-•         It treats reputation as an asset, not a campaign.
+### Good businesses build before they expand
 
-### **Slow is not the same as late**
+One of the most underestimated aspects of building a company is creating systems that work even when the founder is not involved in every decision.
 
-This is not a defence of delay. Some decisions should be made today. Some bugs should be fixed this hour. A slow company can be quick in its actions and patient in its ambitions.
+In the early stages, founders often carry the organisation through personal effort. They know the customers, understand the processes, resolve disagreements and make decisions quickly.
 
-Move fast on the things that can be undone. 
+But that approach has limitations.
 
-Take your time with the things that cannot. 
+A business cannot depend indefinitely on a few individuals remembering everything.
 
-Trust. 
+It needs documented processes, trained people, accountability and a clear understanding of what good work looks like.
 
-Culture. 
+This takes time.
 
-The people you choose. 
+Training someone properly may take longer than hiring another person. Building a reliable process may be less exciting than announcing a new service. Fixing an internal problem may not generate immediate revenue.
 
-The name you are building.
+Yet these decisions determine whether the company can operate consistently as it grows.
 
-### **What compounds**
+A business that invests in its foundation is not necessarily moving slowly. It is preparing itself to move without falling apart.
 
-Compounding is dull in the early years. Very little seems to happen. A good hire helps a little. A kept promise is noticed by one person. A small improvement saves an hour.
+### The hidden cost of shortcuts
 
-Then the hours add up. 
+Shortcuts are attractive because their costs are not always immediate.
 
-The one person tells another. 
+A company may compromise on hiring standards to fill positions quickly. It may accept projects outside its expertise to increase revenue. It may reduce quality checks to meet deadlines.
 
-The good hire trains the next one.
+Initially, the numbers might look encouraging.
 
-I believe the companies that last are built by people willing to take the long way, and to hold their standards while doing it.
+But every shortcut creates a possibility of future correction.
 
-The applause can wait.
+A poor hiring decision affects team productivity. An unrealistic commitment affects customer trust. A weak process creates repeated work. A dissatisfied customer may never return, even if the original problem was eventually resolved.
+
+The real cost is often larger than the original decision.
+
+This is particularly important in service businesses, where reputation is built through repeated experiences rather than a single transaction.
+
+A client does not remember only the presentation that convinced them to sign. They remember whether the business delivered what it promised, communicated honestly and remained dependable when things became difficult.
+
+That is where reputation is earned.
+
+### Patience is a business decision
+
+Patience is often misunderstood as hesitation.
+
+But there is a difference between taking time to make a decision and avoiding a decision altogether.
+
+A patient company can respond quickly to a customer complaint, fix a technical issue immediately and adapt to a changing market.
+
+What it does not do is confuse urgency with importance.
+
+It understands that some decisions can be reversed, while others have consequences that remain for years.
+
+Experimenting with a campaign is relatively easy to reverse. Rebuilding a company's culture after years of poor leadership is considerably harder.
+
+Testing a new market can be a short-term exercise. Recovering customer trust after repeated failures takes much longer.
+
+The ability to distinguish between these decisions is an important part of leadership.
+
+Move quickly where learning is possible. Be deliberate where the consequences are difficult to undo.
+
+### Reputation is built in the ordinary moments
+
+Most companies want a strong reputation.
+
+They invest in marketing, public relations, branding and visibility. They want customers to recognize their name and associate it with quality.
+
+But reputation is not created by communication alone.
+
+It is created by what happens after the communication.
+
+Does the company meet its commitments? 
+
+Does it treat employees consistently? 
+
+Does it acknowledge mistakes? 
+
+Does the quality remain the same when the business is under pressure?
+
+These are ordinary moments, but they have long-term consequences.
+
+A promise kept today becomes a reason for someone to trust the company tomorrow.
+
+A satisfied customer becomes a referral. A well-trained employee becomes someone who can train another person. A reliable process gives the organization room to take on more responsibility.
+
+None of these things produces dramatic results overnight.
+
+Together, however, they create something that competitors cannot easily replicate.
+
+### Growth should not come at the expense of people
+
+There is another side to building a sustainable company that deserves attention.
+
+The people building it.
+
+When businesses grow faster than their teams can adapt, the pressure often moves down the organization. Employees are expected to manage more clients, deliver more work and take on additional responsibilities without necessarily receiving the training or support required.
+
+For some time, people compensate through extra effort.
+
+But extra effort is not a substitute for a good working system.
+
+A company that wants to grow sustainably must also create an environment where people can develop alongside the business.
+
+That means investing in skills, recognizing responsibility, building leadership at different levels and making sure knowledge does not remain concentrated in a handful of individuals.
+
+The objective should not be to build a company where everyone is constantly busy.
+
+It should be to build one where people can consistently do good work.
+
+### Slow is not the same as standing still
+
+I do not believe businesses should deliberately slow themselves down.
+
+Markets change. Technology evolves. Consumer expectations shift. Competitors experiment with new models.
+
+A company that refuses to adapt in the name of stability will eventually lose its relevance.
+
+But there is a difference between moving with purpose and moving simply because everyone else is moving.
+
+Not every trend deserves a response. Not every opportunity deserves an investment. Not every new market is the right market.
+
+Sometimes, the most valuable decision a business can make is to say no.
+
+No to an opportunity it cannot execute properly. No to expansion without the right people. No to a promise that sounds attractive but cannot be fulfilled.
+
+These decisions may not create immediate excitement, but they protect the organization's ability to deliver over time.
+
+### What actually compounds?
+
+Compounding in business is rarely dramatic at the beginning.
+
+A better hiring decision improves a team slightly. A more reliable process saves a few hours. A customer who has a good experience recommends the company to someone else.
+
+Individually, these improvements may appear insignificant.
+
+But businesses are built through repetition.
+
+When good decisions are repeated across teams, customers and years, their impact begins to multiply.
+
+The same is true of poor decisions. Small compromises, repeated often enough, eventually become organizational habits.
+
+This is why the standards a company establishes early matter so much.
+
+They influence what people accept, what leaders reward and what the organization eventually becomes known for.
+
+### My Opinion
+
+I believe the companies that last are not necessarily the ones that move the fastest.
+
+They are the ones that understand what they are building and are willing to protect its quality while growing.
+
+They know that expansion without capability creates pressure. That visibility without credibility has a limited shelf life. And that a strong reputation cannot be manufactured through announcements alone.
+
+There will always be a faster competitor, a bigger announcement or a more impressive growth chart.
+
+That is not a reason to abandon the work that makes a business dependable.
+
+Build the systems. Train the people. Keep the promises. Understand the customer. Improve the product or service.
+
+And when the opportunity to take a shortcut appears, consider what it might cost in the long run.
+
+Because the real achievement is not simply building a company that grows.
+
+It is building one that can continue to grow without losing the qualities that made it worth building in the first place.
+
+**The applause can wait. The foundation cannot.**
