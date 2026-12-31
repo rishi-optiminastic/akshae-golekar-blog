@@ -9,9 +9,7 @@ draft: false
 ---
 # Long Way Round: In Praise of Slow Companies
 
-*Speed gets attention.* 
-
-*Consistency builds businesses.*
+*Speed gets attention. Consistency builds businesses.*
 
 We have become very good at celebrating speed.
 
